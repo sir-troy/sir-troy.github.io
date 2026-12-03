@@ -444,6 +444,32 @@ footer .brand svg{width:26px;height:26px}
 
 /* responsive */
 
+/* useful-indeed branded slideshow */
+.ui-brand{background:#f1ebdd;color:#17140f;border:1.5px solid #17140f;border-radius:26px;padding:28px;box-shadow:8px 8px 0 #17140f;background-image:radial-gradient(rgba(23,20,15,.12) 1.2px,transparent 1.4px);background-size:22px 22px}
+.ui-brand .kicker{color:#6d6555}
+.ui-brand-top{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-bottom:22px}
+.ui-brand-top img{width:64px;height:64px}
+.ui-word{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:.95;letter-spacing:-.02em;margin:2px 0 6px;color:#17140f}
+.ui-word i{color:#8a8170}
+.ui-tag{margin:0;color:#3a342a;max-width:56ch}
+.ui-count{text-align:center;background:#17140f;color:#f1ebdd;border-radius:20px;padding:16px 22px}
+.ui-count b{display:block;font:400 54px/1 'Instrument Serif',Georgia,serif}
+.ui-count span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.ui-show{position:relative;overflow:hidden;border-radius:20px;border:1.5px solid #17140f;background:#fffdf7}
+.ui-track{display:flex;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.ui-slide{flex:0 0 100%;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:34px 70px;min-height:230px;box-sizing:border-box;text-decoration:none;background:var(--c);color:var(--on)}
+.ui-slide img{width:120px;height:120px;border-radius:28px;box-shadow:0 0 0 2px var(--on);background:#fff}
+.ui-slide .tg{font:700 12px var(--body);letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.ui-slide h3{font:400 clamp(30px,4vw,46px)/1 'Instrument Serif',Georgia,serif;margin:6px 0 10px;color:var(--on)}
+.ui-slide p{margin:0 0 12px;max-width:60ch;opacity:.9;color:var(--on)}
+.ui-slide .go{font:600 13px var(--body);border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.ui-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1.5px solid #17140f;background:#f1ebdd;color:#17140f;font-size:24px;line-height:1;cursor:pointer;z-index:2}
+.ui-nav.prev{left:12px}.ui-nav.next{right:12px}
+.ui-meta{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:10px 16px;font:600 12px ui-monospace,monospace;color:#17140f;background:rgba(241,235,221,.9)}
+.ui-bar{flex:1;height:3px;background:rgba(23,20,15,.15);border-radius:3px;overflow:hidden}.ui-bar i{display:block;height:100%;background:#17140f;width:0}
+.ui-brand .shelf-foot .stack span{background:#fffdf7;border-color:#cfc5ad;color:#3a342a}
+@media (max-width:700px){.ui-brand{padding:18px;box-shadow:5px 5px 0 #17140f}.ui-brand-top{grid-template-columns:auto 1fr}.ui-count{grid-column:1/-1}.ui-slide{grid-template-columns:1fr;padding:26px 54px 44px;text-align:center;justify-items:center}.ui-slide img{width:84px;height:84px}}
+@media (prefers-reduced-motion:reduce){.ui-track{transition:none}}
 /* Side projects: useful-indeed (filled from useful-indeed.com/tools.js) */
 #side .kicker{color:var(--mint)}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
@@ -513,6 +539,7 @@ footer .brand svg{width:26px;height:26px}
 <script>
 (function(){var t=null;try{t=localStorage.getItem('troy-theme');}catch(e){}document.documentElement.setAttribute('data-theme',t||'dark');})();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 </head>
 <body>
 <div id="progress"></div>
@@ -644,27 +671,7 @@ footer .brand svg{width:26px;height:26px}
           </div>
         </div>
       </article>
-      <article class="proj" style="--tint:var(--mint-soft);--accent:var(--mint)">
-        <figure class="diagram">
-          <div class="scroll"><svg id="d-sage" role="img" aria-label="Sage 50 reporting flow: a client company in Canada or the US requests a report and pays the quote; Sage 50 Canada and US data flows through the Logicim Excel add-on with formulas, VBA and macros into a custom Excel report; the client reviews and requests iterations until the report is approved and delivered."></svg></div>
-          <figcaption><span>Live flow · Sage 50 to client-ready Excel reports · hover a box for details <span class="swipe">· swipe →</span></span><span class="legend"><span><i></i>data flow</span><span><i class="n"></i>iteration</span></span></figcaption>
-        </figure>
-        <div class="info">
-          <div class="lead">
-            <span class="tag">Accounting reports · Freelance</span>
-            <h3>Sage 50 to Custom Accounting Reports</h3>
-            <p>Custom Excel accounting reports built on live Sage 50 data for client companies across Canada and the US.</p>
-          </div>
-          <div class="detail">
-            <ul>
-              <li>Sources data from Sage 50 Canada and US editions.</li>
-              <li>Connects Sage 50 to Microsoft Excel through the Logicim add-on, using its built-in formulas plus VBA and macros.</li>
-              <li>Each report starts from a client request: once the quote is paid, I build the workbook and handle any iteration requests until it's approved.</li>
-            </ul>
-            <div class="chips"><span data-logo="sage">Sage 50</span><span data-logo="xl">Microsoft Excel</span><span>Logicim add-on</span><span data-logo="excel">VBA &amp; Macros</span><span>SQL</span></div>
-          </div>
-        </div>
-      </article>
+      
 
       <article class="proj" style="--tint:var(--lav-soft);--accent:var(--lav)">
         <figure class="diagram">
@@ -750,6 +757,27 @@ footer .brand svg{width:26px;height:26px}
               <li>Reported SLA, incident trends and job health to business leaders.</li>
             </ul>
             <div class="chips"><span data-logo="informatica">Informatica</span><span>ESP Workstation</span><span data-logo="servicenow">ServiceNow</span><span data-logo="putty">PuTTY</span><span data-logo="oracle">Oracle</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="proj" style="--tint:var(--mint-soft);--accent:var(--mint)">
+        <figure class="diagram">
+          <div class="scroll"><svg id="d-sage" role="img" aria-label="Sage 50 reporting flow: a client company in Canada or the US requests a report and pays the quote; Sage 50 Canada and US data flows through the Logicim Excel add-on with formulas, VBA and macros into a custom Excel report; the client reviews and requests iterations until the report is approved and delivered."></svg></div>
+          <figcaption><span>Live flow · Sage 50 to client-ready Excel reports · hover a box for details <span class="swipe">· swipe →</span></span><span class="legend"><span><i></i>data flow</span><span><i class="n"></i>iteration</span></span></figcaption>
+        </figure>
+        <div class="info">
+          <div class="lead">
+            <span class="tag">Accounting reports · Freelance</span>
+            <h3>Sage 50 to Custom Accounting Reports</h3>
+            <p>Custom Excel accounting reports built on live Sage 50 data for client companies across Canada and the US.</p>
+          </div>
+          <div class="detail">
+            <ul>
+              <li>Sources data from Sage 50 Canada and US editions.</li>
+              <li>Connects Sage 50 to Microsoft Excel through the Logicim add-on, using its built-in formulas plus VBA and macros.</li>
+              <li>Each report starts from a client request: once the quote is paid, I build the workbook and handle any iteration requests until it's approved.</li>
+            </ul>
+            <div class="chips"><span data-logo="sage">Sage 50</span><span data-logo="xl">Microsoft Excel</span><span>Logicim add-on</span><span data-logo="excel">VBA &amp; Macros</span><span>SQL</span></div>
           </div>
         </div>
       </article>
@@ -852,14 +880,22 @@ footer .brand svg{width:26px;height:26px}
 
 <section id="side">
   <div class="wrap">
-    <div class="head">
-      <div><div class="kicker">Side projects</div><h2>useful-indeed: small tools I build for fun</h2></div>
-      <p class="sub">Free web tools I make in my spare time. Everything runs in the browser, so people's files and data stay on their own device.</p>
-    </div>
-    <div class="shelf" id="shelf" data-reveal><p class="shelf-note">Loading the shelf…</p></div>
-    <div class="shelf-foot">
-      <div class="stack" aria-label="Built with"><span>HTML · CSS · JavaScript</span><span>Web Audio &amp; Canvas</span><span>GitHub Pages</span><span>Cloudflare</span></div>
-      <a class="btn soft" href="https://useful-indeed.com" target="_blank" rel="noopener">Visit the whole shelf <span class="arr">→</span></a>
+    <div class="ui-brand" data-reveal>
+      <div class="ui-brand-top">
+        <img src="https://useful-indeed.com/logos/useful-indeed.svg" alt="" width="64" height="64">
+        <div><div class="kicker">Side project</div><h2 class="ui-word">useful<i>-</i>indeed</h2><p class="ui-tag">A growing shelf of free web tools that run in your browser. Files and data stay on the user's own device.</p></div>
+        <div class="ui-count"><b id="uiCount">—</b><span>systems published</span></div>
+      </div>
+      <div class="ui-show" id="uiShow" aria-roledescription="carousel" aria-label="useful-indeed tools">
+        <div class="ui-track" id="uiTrack"><p class="shelf-note" style="padding:30px">Loading the shelf…</p></div>
+        <button class="ui-nav prev" id="uiPrev" type="button" aria-label="Previous tool">‹</button>
+        <button class="ui-nav next" id="uiNext" type="button" aria-label="Next tool">›</button>
+        <div class="ui-meta"><span id="uiPos">00 / 00</span><span class="ui-bar"><i id="uiBar"></i></span></div>
+      </div>
+      <div class="shelf-foot">
+        <div class="stack" aria-label="Built with"><span>HTML · CSS · JavaScript</span><span>Web Audio &amp; Canvas</span><span>GitHub Pages</span><span>Cloudflare</span></div>
+        <a class="btn soft" href="https://useful-indeed.com" target="_blank" rel="noopener">Visit useful-indeed.com <span class="arr">→</span></a>
+      </div>
     </div>
   </div>
 </section>
@@ -870,10 +906,11 @@ footer .brand svg{width:26px;height:26px}
       <div>
         <div class="kicker">Get in touch</div>
         <h2>Have data that needs to flow? Let's talk.</h2>
-        <p>Open to data engineering roles, freelance projects and speaking invitations. Reach me by email or through any of these platforms.</p>
+        <p>Open to data engineering roles, freelance projects and speaking invitations. Reach me by email, phone or any of these platforms.</p>
       </div>
       <div class="clinks">
         <button type="button" id="copyEmail"><span class="ci w img"><img src="data:image/webp;base64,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" alt="Gmail"></span><span class="t" id="emailText">troylacson0905998@gmail.com</span><small id="copyLabel">Copy</small></button>
+        <a href="tel:+639350188520"><span class="ci w" style="display:grid;place-items:center"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span class="t">+63 935 018 8520</span><small>Call</small></a>
         <a href="https://www.linkedin.com/in/sirtroy/" rel="noopener"><span class="ci w" data-ic="linkedin"></span><span class="t">LinkedIn</span><small>↗</small></a>
         <a href="https://www.upwork.com/freelancers/~017cb9a53d9efcf48e?mp_source=share" rel="noopener"><span class="ci w" data-ic="upwork"></span><span class="t">Upwork</span><small>↗</small></a>
         <a href="https://www.onlinejobs.ph/jobseekers/info/3493805" rel="noopener"><span class="ci w img"><img src="data:image/webp;base64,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" alt=""></span><span class="t">OnlineJobs.ph</span><small>↗</small></a>
@@ -885,13 +922,6 @@ footer .brand svg{width:26px;height:26px}
 </main>
 
 <footer><div class="wrap">
-  <div class="socials" aria-label="Social media">
-    <span class="soc-na" tabindex="0" role="img" aria-label="Facebook: not available right now" data-tip="Not available right now" data-ic="s-facebook"></span>
-    <span class="soc-na" tabindex="0" role="img" aria-label="Instagram: not available right now" data-tip="Not available right now" data-ic="s-instagram"></span>
-    <a href="https://www.linkedin.com/in/sirtroy/" rel="noopener" aria-label="LinkedIn" data-ic="s-linkedin"></a>
-    <span class="soc-na" tabindex="0" role="img" aria-label="Telegram: not available right now" data-tip="Not available right now" data-ic="s-telegram"></span>
-    <span class="soc-na" tabindex="0" role="img" aria-label="WhatsApp: not available right now" data-tip="Not available right now" data-ic="s-whatsapp"></span>
-  </div>
   <span class="copy"><a class="brand" href="#top"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="stg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b8cff"/><stop offset=".5" stop-color="#6a56e8"/><stop offset="1" stop-color="#3a2a9e"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#stg2)"/><path d="M22 19h20M32 19v20a5.5 5.5 0 0 0 5.5 5.5" fill="none" stroke="#fff" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14.5" cy="19" r="3.3" fill="#fff"/><circle cx="49.5" cy="19" r="3.3" fill="#fff"/><circle cx="45" cy="44.5" r="3.3" fill="#fff"/></svg></a>© <span id="yr">2026</span> Sir Troy · Data Engineer</span>
 </div></footer>
 
@@ -1348,17 +1378,35 @@ document.getElementById('copyEmail').addEventListener('click', async () => {
 </script>
 <script src="https://useful-indeed.com/tools.js" defer></script>
 <script>
-/* Side projects: the list comes from useful-indeed.com, so new tools show up here by themselves */
+/* useful-indeed slideshow: the list comes from useful-indeed.com/tools.js, so new tools appear by themselves */
 window.addEventListener('load', function(){
-  var box = document.getElementById('shelf'); if (!box) return;
-  var T = (window.USEFUL_TOOLS || []).filter(function(t){ return t && t.id; });
-  if (!T.length){ box.innerHTML = '<p class="shelf-note">See all the tools at <a href="https://useful-indeed.com" target="_blank" rel="noopener">useful-indeed.com</a>.</p>'; return; }
+  var track = document.getElementById('uiTrack'); if (!track) return;
+  var ALL = (window.USEFUL_TOOLS || []).filter(function(t){ return t && t.id; });
+  var T = ALL.filter(function(t){ return !t.hidden; });
+  document.getElementById('uiCount').textContent = ALL.length || '—';
+  if (!T.length){ track.innerHTML = '<p class="shelf-note" style="padding:30px">See all the tools at <a href="https://useful-indeed.com" target="_blank" rel="noopener">useful-indeed.com</a>.</p>'; return; }
   var esc = function(x){ return String(x).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
-  box.innerHTML = T.map(function(t){
+  track.innerHTML = T.map(function(t, i){
     var url = t.href || ('https://' + t.id + '.useful-indeed.com');
-    return '<a class="tool" href="' + url + '" target="_blank" rel="noopener"><img src="https://useful-indeed.com/logos/' + esc(t.id) + '.svg" alt="" loading="lazy" width="44" height="44">' +
-      '<span><b>' + esc(t.name) + '</b><span class="tg">' + esc(t.tag || t.cat || '') + '</span><p>' + esc(t.d || '') + '</p></span></a>';
+    return '<a class="ui-slide" href="' + url + '" target="_blank" rel="noopener" style="--c:' + esc(t.c || '#17140f') + ';--on:' + esc(t.on || '#f1ebdd') + '" aria-label="' + esc(t.name) + ' (' + (i+1) + ' of ' + T.length + ')"' + (i ? ' tabindex="-1"' : '') + '>' +
+      '<img src="https://useful-indeed.com/logos/' + esc(t.id) + '.svg" alt="" loading="lazy" width="120" height="120">' +
+      '<span><span class="tg">' + esc(t.tag || t.cat || '') + '</span><h3>' + esc(t.name) + '</h3><p>' + esc(t.d || '') + '</p><span class="go">Open ' + esc(t.id) + '.useful-indeed.com →</span></span></a>';
   }).join('');
+  var n = T.length, cur = 0, timer = null, DUR = 3800, show = document.getElementById('uiShow'), bar = document.getElementById('uiBar'), pos = document.getElementById('uiPos');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function pad(x){ return String(x).padStart(2, '0'); }
+  function go(k){ cur = (k + n) % n; track.style.transform = 'translateX(' + (-100 * cur) + '%)'; pos.textContent = pad(cur + 1) + ' / ' + pad(n);
+    [].forEach.call(track.children, function(a, i){ a.tabIndex = i === cur ? 0 : -1; });
+    if (!reduce){ bar.style.transition = 'none'; bar.style.width = '0'; void bar.offsetWidth; bar.style.transition = 'width ' + DUR + 'ms linear'; bar.style.width = '100%'; } }
+  function play(){ stop(); if (!reduce) timer = setInterval(function(){ go(cur + 1); }, DUR); }
+  function stop(){ clearInterval(timer); timer = null; }
+  document.getElementById('uiPrev').onclick = function(){ go(cur - 1); play(); };
+  document.getElementById('uiNext').onclick = function(){ go(cur + 1); play(); };
+  show.addEventListener('mouseenter', stop); show.addEventListener('mouseleave', play);
+  show.addEventListener('focusin', stop); show.addEventListener('focusout', play);
+  var x0 = null; show.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+  show.addEventListener('touchend', function(e){ if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40){ go(cur + (dx < 0 ? 1 : -1)); play(); } x0 = null; });
+  go(0); play();
 });
 </script>
 </body>
