@@ -444,32 +444,7 @@ footer .brand svg{width:26px;height:26px}
 
 /* responsive */
 
-/* useful-indeed branded slideshow */
-.ui-brand{background:#f1ebdd;color:#17140f;border:1.5px solid #17140f;border-radius:26px;padding:28px;box-shadow:8px 8px 0 #17140f;background-image:radial-gradient(rgba(23,20,15,.12) 1.2px,transparent 1.4px);background-size:22px 22px}
-.ui-brand .kicker{color:#6d6555}
-.ui-brand-top{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;margin-bottom:22px}
-.ui-brand-top img{width:64px;height:64px}
-.ui-word{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(40px,6vw,64px);line-height:.95;letter-spacing:-.02em;margin:2px 0 6px;color:#17140f}
-.ui-word i{color:#8a8170}
-.ui-tag{margin:0;color:#3a342a;max-width:56ch}
-.ui-count{text-align:center;background:#17140f;color:#f1ebdd;border-radius:20px;padding:16px 22px}
-.ui-count b{display:block;font:400 54px/1 'Instrument Serif',Georgia,serif}
-.ui-count span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
-.ui-show{position:relative;overflow:hidden;border-radius:20px;border:1.5px solid #17140f;background:#fffdf7}
-.ui-track{display:flex;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.ui-slide{flex:0 0 100%;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;padding:34px 70px;min-height:230px;box-sizing:border-box;text-decoration:none;background:var(--c);color:var(--on)}
-.ui-slide img{width:120px;height:120px;border-radius:28px;box-shadow:0 0 0 2px var(--on);background:#fff}
-.ui-slide .tg{font:700 12px var(--body);letter-spacing:.12em;text-transform:uppercase;opacity:.8}
-.ui-slide h3{font:400 clamp(30px,4vw,46px)/1 'Instrument Serif',Georgia,serif;margin:6px 0 10px;color:var(--on)}
-.ui-slide p{margin:0 0 12px;max-width:60ch;opacity:.9;color:var(--on)}
-.ui-slide .go{font:600 13px var(--body);border-bottom:1.5px solid currentColor;padding-bottom:2px}
-.ui-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1.5px solid #17140f;background:#f1ebdd;color:#17140f;font-size:24px;line-height:1;cursor:pointer;z-index:2}
-.ui-nav.prev{left:12px}.ui-nav.next{right:12px}
-.ui-meta{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:12px;padding:10px 16px;font:600 12px ui-monospace,monospace;color:#17140f;background:rgba(241,235,221,.9)}
-.ui-bar{flex:1;height:3px;background:rgba(23,20,15,.15);border-radius:3px;overflow:hidden}.ui-bar i{display:block;height:100%;background:#17140f;width:0}
-.ui-brand .shelf-foot .stack span{background:#fffdf7;border-color:#cfc5ad;color:#3a342a}
-@media (max-width:700px){.ui-brand{padding:18px;box-shadow:5px 5px 0 #17140f}.ui-brand-top{grid-template-columns:auto 1fr}.ui-count{grid-column:1/-1}.ui-slide{grid-template-columns:1fr;padding:26px 54px 44px;text-align:center;justify-items:center}.ui-slide img{width:84px;height:84px}}
-@media (prefers-reduced-motion:reduce){.ui-track{transition:none}}
+.ui-h{display:flex;align-items:center;gap:14px}.ui-h img{width:52px;height:52px;flex:none}
 /* Side projects: useful-indeed (filled from useful-indeed.com/tools.js) */
 #side .kicker{color:var(--mint)}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
@@ -880,22 +855,14 @@ footer .brand svg{width:26px;height:26px}
 
 <section id="side">
   <div class="wrap">
-    <div class="ui-brand" data-reveal>
-      <div class="ui-brand-top">
-        <img src="https://useful-indeed.com/logos/useful-indeed.svg" alt="" width="64" height="64">
-        <div><div class="kicker">Side project</div><h2 class="ui-word">useful<i>-</i>indeed</h2><p class="ui-tag">A growing shelf of free web tools that run in your browser. Files and data stay on the user's own device.</p></div>
-        <div class="ui-count"><b id="uiCount">—</b><span>systems published</span></div>
-      </div>
-      <div class="ui-show" id="uiShow" aria-roledescription="carousel" aria-label="useful-indeed tools">
-        <div class="ui-track" id="uiTrack"><p class="shelf-note" style="padding:30px">Loading the shelf…</p></div>
-        <button class="ui-nav prev" id="uiPrev" type="button" aria-label="Previous tool">‹</button>
-        <button class="ui-nav next" id="uiNext" type="button" aria-label="Next tool">›</button>
-        <div class="ui-meta"><span id="uiPos">00 / 00</span><span class="ui-bar"><i id="uiBar"></i></span></div>
-      </div>
-      <div class="shelf-foot">
-        <div class="stack" aria-label="Built with"><span>HTML · CSS · JavaScript</span><span>Web Audio &amp; Canvas</span><span>GitHub Pages</span><span>Cloudflare</span></div>
-        <a class="btn soft" href="https://useful-indeed.com" target="_blank" rel="noopener">Visit useful-indeed.com <span class="arr">→</span></a>
-      </div>
+    <div class="head">
+      <div><div class="kicker">Side projects</div><h2 class="ui-h"><img src="https://useful-indeed.com/logos/useful-indeed.svg" alt="useful-indeed" width="52" height="52"><span>small tools I build for fun</span></h2></div>
+      <p class="sub"><b id="uiCount">Free</b> web tools I make in my spare time. Everything runs in the browser, so people's files and data stay on their own device.</p>
+    </div>
+    <div class="shelf" id="shelf" data-reveal><p class="shelf-note">Loading the shelf…</p></div>
+    <div class="shelf-foot">
+      <div class="stack" aria-label="Built with"><span>HTML · CSS · JavaScript</span><span>Web Audio &amp; Canvas</span><span>GitHub Pages</span><span>Cloudflare</span></div>
+      <a class="btn soft" href="https://useful-indeed.com" target="_blank" rel="noopener">Visit the whole shelf <span class="arr">→</span></a>
     </div>
   </div>
 </section>
@@ -1378,35 +1345,19 @@ document.getElementById('copyEmail').addEventListener('click', async () => {
 </script>
 <script src="https://useful-indeed.com/tools.js" defer></script>
 <script>
-/* useful-indeed slideshow: the list comes from useful-indeed.com/tools.js, so new tools appear by themselves */
+/* Side projects: the list comes from useful-indeed.com, so new tools show up here by themselves */
 window.addEventListener('load', function(){
-  var track = document.getElementById('uiTrack'); if (!track) return;
-  var ALL = (window.USEFUL_TOOLS || []).filter(function(t){ return t && t.id; });
-  var T = ALL.filter(function(t){ return !t.hidden; });
-  document.getElementById('uiCount').textContent = ALL.length || '—';
-  if (!T.length){ track.innerHTML = '<p class="shelf-note" style="padding:30px">See all the tools at <a href="https://useful-indeed.com" target="_blank" rel="noopener">useful-indeed.com</a>.</p>'; return; }
+  var box = document.getElementById('shelf'); if (!box) return;
+  var T = (window.USEFUL_TOOLS || []).filter(function(t){ return t && t.id; });
+  if (!T.length){ box.innerHTML = '<p class="shelf-note">See all the tools at <a href="https://useful-indeed.com" target="_blank" rel="noopener">useful-indeed.com</a>.</p>'; return; }
+  var cnt = document.getElementById('uiCount'); if (cnt) cnt.textContent = T.length + ' free';
+  T = T.filter(function(t){ return !t.hidden; });
   var esc = function(x){ return String(x).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
-  track.innerHTML = T.map(function(t, i){
+  box.innerHTML = T.map(function(t){
     var url = t.href || ('https://' + t.id + '.useful-indeed.com');
-    return '<a class="ui-slide" href="' + url + '" target="_blank" rel="noopener" style="--c:' + esc(t.c || '#17140f') + ';--on:' + esc(t.on || '#f1ebdd') + '" aria-label="' + esc(t.name) + ' (' + (i+1) + ' of ' + T.length + ')"' + (i ? ' tabindex="-1"' : '') + '>' +
-      '<img src="https://useful-indeed.com/logos/' + esc(t.id) + '.svg" alt="" loading="lazy" width="120" height="120">' +
-      '<span><span class="tg">' + esc(t.tag || t.cat || '') + '</span><h3>' + esc(t.name) + '</h3><p>' + esc(t.d || '') + '</p><span class="go">Open ' + esc(t.id) + '.useful-indeed.com →</span></span></a>';
+    return '<a class="tool" href="' + url + '" target="_blank" rel="noopener"><img src="https://useful-indeed.com/logos/' + esc(t.id) + '.svg" alt="" loading="lazy" width="44" height="44">' +
+      '<span><b>' + esc(t.name) + '</b><span class="tg">' + esc(t.tag || t.cat || '') + '</span><p>' + esc(t.d || '') + '</p></span></a>';
   }).join('');
-  var n = T.length, cur = 0, timer = null, DUR = 3800, show = document.getElementById('uiShow'), bar = document.getElementById('uiBar'), pos = document.getElementById('uiPos');
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function pad(x){ return String(x).padStart(2, '0'); }
-  function go(k){ cur = (k + n) % n; track.style.transform = 'translateX(' + (-100 * cur) + '%)'; pos.textContent = pad(cur + 1) + ' / ' + pad(n);
-    [].forEach.call(track.children, function(a, i){ a.tabIndex = i === cur ? 0 : -1; });
-    if (!reduce){ bar.style.transition = 'none'; bar.style.width = '0'; void bar.offsetWidth; bar.style.transition = 'width ' + DUR + 'ms linear'; bar.style.width = '100%'; } }
-  function play(){ stop(); if (!reduce) timer = setInterval(function(){ go(cur + 1); }, DUR); }
-  function stop(){ clearInterval(timer); timer = null; }
-  document.getElementById('uiPrev').onclick = function(){ go(cur - 1); play(); };
-  document.getElementById('uiNext').onclick = function(){ go(cur + 1); play(); };
-  show.addEventListener('mouseenter', stop); show.addEventListener('mouseleave', play);
-  show.addEventListener('focusin', stop); show.addEventListener('focusout', play);
-  var x0 = null; show.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
-  show.addEventListener('touchend', function(e){ if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40){ go(cur + (dx < 0 ? 1 : -1)); play(); } x0 = null; });
-  go(0); play();
 });
 </script>
 </body>
