@@ -603,6 +603,16 @@ footer .brand svg{width:26px;height:26px}
 @media (min-width:641px) and (max-width:1024px){.skills .skill:last-child{grid-column:span 2}}
 .side-stack{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 22px}
 .side-stack span{font:600 12.5px var(--body);padding:6px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--text2)}
+/* scrollbar */
+@supports (-moz-appearance:none){html{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--lav) 70%,transparent) var(--bg)}}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{border:3px solid var(--bg);border-radius:99px;background:linear-gradient(180deg,var(--lav),color-mix(in srgb,var(--lav) 55%,var(--peach)))}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--peach),var(--lav))}
+::-webkit-scrollbar-corner{background:var(--bg)}
+.tscroll::-webkit-scrollbar,.scroll::-webkit-scrollbar{height:8px}
+.tscroll::-webkit-scrollbar-track,.scroll::-webkit-scrollbar-track{background:transparent}
+.tscroll::-webkit-scrollbar-thumb,.scroll::-webkit-scrollbar-thumb{border:2px solid transparent;background-clip:padding-box}
 </style>
 <script>
 (function(){var t=null;try{t=localStorage.getItem('troy-theme');}catch(e){}document.documentElement.setAttribute('data-theme',t||'dark');})();
